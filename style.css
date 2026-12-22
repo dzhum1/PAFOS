@@ -51,3 +51,8 @@ html {
     pointer-events: auto;
   }
 }
+min-width: 601px {
+  .menu-toggle {
+    display: none !important;
+  }
+}
