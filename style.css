@@ -51,7 +51,8 @@ html {
     pointer-events: auto;
   }
 }
-@media (min-width: 601px) {
+/* Скрываем мобильное меню на компьютерах */
+@media screen and (min-width: 601px) {
   .menu-toggle {
     display: none !important;
   }
