@@ -51,9 +51,22 @@ html {
     pointer-events: auto;
   }
 }
-/* Скрываем мобильное меню на компьютерах */
-@media screen and (min-width: 601px) {
-  .menu-toggle {
+@media (min-width: 768px) {
+
+  header.header button#menuToggle {
+
     display: none !important;
+
   }
+
+}
+
+@media (max-width: 767px) {
+
+  header.header button#menuToggle {
+
+    display: block !important;
+
+  }
+
 }
